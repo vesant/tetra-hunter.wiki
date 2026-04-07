@@ -11,5 +11,3 @@
 
 ### For Developers
 *   [[Developer-Documentation]]
-
----
